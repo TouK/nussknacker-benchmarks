@@ -1,4 +1,6 @@
 Date,Step,Value
+2026-12-14T00:29:41Z,|prepareData,3959171.00|,|runScenario,10759.00|
+2026-12-14T00:29:41Z,|verifyResult,602155.00|,
 2026-12-12T00:31:36Z,|prepareData,4067116.00|,|runScenario,10834.00|
 2026-12-12T00:31:36Z,|verifyResult,593984.00|,
 2026-12-11T00:22:44Z,|prepareData,3705837.00|,|runScenario,10750.00|
@@ -55,7 +57,3 @@ Date,Step,Value
 2026-11-16T00:03:44Z,|verifyResult,304102.00|,
 2026-11-15T00:31:03Z,|prepareData,4021353.00|,|runScenario,10794.00|
 2026-11-15T00:31:03Z,|verifyResult,591366.00|,
-2026-11-14T00:31:48Z,|prepareData,4062264.00|,|runScenario,10702.00|
-2026-11-14T00:31:48Z,|verifyResult,615631.00|,
-2026-11-13T00:33:32Z,|prepareData,4132348.00|,|runScenario,11070.00|
-2026-11-13T00:33:32Z,|verifyResult,610077.00|,
